@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Open Sans', sans-serif;
+  }
+  
+  h1, h2, h3, h4, .font-serif-title {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+:root {
+  --color-primary: #012d1d;
+  --color-primary-container: #1b4332;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #86af99;
+  --color-secondary: #4e644f;
+  --color-secondary-container: #cde6cc;
+  --color-on-secondary: #ffffff;
+  --color-tertiary: #3f1d00;
+  --color-tertiary-container: #5f2f00;
+  --color-tertiary-fixed-dim: #ffb780;
+  --color-background: #f9faf6;
+  --color-on-background: #1a1c1a;
+  --color-on-surface-variant: #414844;
+  --color-surface-container-low: #f3f4f0;
+  --color-surface-container-high: #e7e9e5;
+  --color-surface-container-highest: #e2e3df;
+}
+
+/* Glassmorphism utilities */
+.glass {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-dark {
+  background: rgba(27, 67, 50, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Tonal elevation level 1 */
+.card-elevation {
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px -2px rgba(11, 32, 16, 0.08);
+  border: 1px solid #cde6cc;
+}
+
+.card-elevation-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card-elevation-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px -4px rgba(1, 45, 29, 0.15);
+  border-color: #86af99;
+}
+
+/* Hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
